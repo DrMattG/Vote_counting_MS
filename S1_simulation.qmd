@@ -35,8 +35,9 @@ These simulated studies were synthesised using three approaches:
 set.seed(123)
 
 # Packages
-# install.packages(c("dplyr","ggplot2","metafor","tibble"))
+# install.packages(c("dplyr","ggplot2","metafor","tibble", "tidyr))
 library(dplyr)
+library(tidyr)
 library(ggplot2)
 library(metafor)
 library(tibble)
@@ -267,7 +268,7 @@ ggplot2::ggsave("plots/Sim1.png", last_plot(),device = "png")
 
 #### Simulation scenario 2: accumulation of underpowered studies
 
-In the second scenario, we examined the behaviour of vote-counting as the number of studies increased, following the counterintuitive property described by Hedges and Olkin (1980). All simulated studies estimated the same small positive true effect, but individual studies were underpowered due to large sampling variance.
+In the second scenario, we examined the behaviour of vote-counting as the number of studies increased, following the counter-intuitive property described by Hedges and Olkin (1980). All simulated studies estimated the same small positive true effect, but individual studies were underpowered due to large sampling variance.
 
 We simulated evidence bases of increasing size (from small to large numbers of studies), repeatedly generating new sets of underpowered studies at each level. For each simulated evidence base, we recorded whether the synthesis method correctly concluded that a positive effect was present.
 
